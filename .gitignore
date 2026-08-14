@@ -1,0 +1,89 @@
+# Xcode
+build/
+DerivedData/
+*.pbxuser
+*.perspective
+*.perspectivev3
+*.xcworkspace/xcuserdata/
+*.playground
+xcuserdata/
+.xcodeproject/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+*.resolved
+Package.resolved
+
+# CocoaPods
+Pods/
+Podfile.lock
+*.podspec
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# Logs
+*.log
+log.txt
+logs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Secrets
+secrets/
+*.pem
+*.key
+*.p12
+*.mobileprovision
+Secrets/
+
+# Build artifacts
+*.app
+*.ipa
+*.dSYM
+
+# Temporary files
+*.tmp
+.tmp/
+tmp/
+temp/
+
+# Generated files
+generated/
+**/Generated/
+
+# OS specific
+Thumbs.db
+desktop.ini
+
+# Test coverage
+coverage/
+*.lcov
+.coverage
+
+# Node (if using npm for tools)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python (if using scripts)
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
